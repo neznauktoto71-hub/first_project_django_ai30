@@ -1,0 +1,12 @@
+<h1>products</h1>
+
+{%for i in products%}
+
+<p>котегориясы: {{i.category}}</p>
+<p><a href="{% url 'product-detail' i.pk %}">аты: {{i.product_name}}</a></p>
+<p>баасы: {{i.price}}</p>
+
+
+{%endfor%}
+
+<button><a href="{% url 'product-create' %}">Create</a></button>
